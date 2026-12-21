@@ -260,8 +260,8 @@
  },
  "anchors": {
   "bankRate": 4,
-  "sonia": 3.9867,
-  "asOf": "2026-12-16"
+  "sonia": 3.9875,
+  "asOf": "2026-12-17"
  },
  "quoted": {
   "mortgage2yFix75": {
@@ -271,5 +271,5 @@
   }
  },
  "suggested": null,
- "fetchedAt": "2026-12-18T18:05:33.361Z"
+ "fetchedAt": "2026-12-21T21:39:12.547Z"
 }
